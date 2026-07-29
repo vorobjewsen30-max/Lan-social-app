@@ -1,0 +1,6 @@
+{
+  "name": "Локальная Соцсеть",
+  "description": "Приложение для общения и обмена файлами в локальной сети (LAN) без внешних серверов",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
